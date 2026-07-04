@@ -1,0 +1,23 @@
+a = input("enter your number one: ")
+b = input("enter your number two: ")
+a = int(a)
+b = int(b)
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a // b)
+print(a % b)
+print(a**b)
+
+print("---------------------------------")
+print("a == b : ", a == b)
+print("a != b : ", a != b)
+print("a > b : ", a > b)
+print("a < b : ", a < b)
+print("a >= b: ", a >= b)
+print("a <= b: ", a <= b)
+
+print("---------------------------------")
+print("a >= 18 And a <= 60: ", a >= 18 and a <= 60)
