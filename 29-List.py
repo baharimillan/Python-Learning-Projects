@@ -13,9 +13,14 @@ for student in students:
 
 i = int(input("pls enter number to remove: "))
 
-students.pop(i - 1)
+students.pop(1 - 1)
+students.remove(i)
 
-i = 1
-for student in students:
-    print(i, ".", student)
+for x in students:
+    print(x)
+
+i = 0
+while i < len(students):
+    x = students[i]
+    print(x)
     i += 1

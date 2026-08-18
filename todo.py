@@ -9,7 +9,8 @@ def menu():
     print("1 = Add Task")
     print("2 = Remove Task")
     print("3 = Show Tasks")
-    print("4 = Exit")
+    print("4 = Save Tasks")
+    print("5 = Exit")
     user = int(input("Enter your choice: "))
     return user
 
@@ -29,7 +30,19 @@ def Show():
         i += 1
     print("-" * 50)
 
+def Save():
+    myFile = open("Task.txt", "w")
+    for item in todo:
+        myFile.write(item + "\n")
+    myFile.close()
 
+def Load():
+    myFile = open("Task.txt", "r")
+    for item in myFile:
+        todo.append(item.strip())
+    myFile.close()
+
+Load()
 Clear()
 while True:
     choice = menu()
@@ -45,6 +58,9 @@ while True:
         Clear()
         Show()
     elif choice == 4:
+        Clear()
+        Save()
+    elif choice == 5:
         break
     else:
         print("invalid choice")
